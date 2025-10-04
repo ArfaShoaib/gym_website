@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-section",
+      "description": "A person working out in a modern gym",
+      "imageUrl": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxneW0lMjB3b3Jrb3V0fGVufDB8fHx8MTc1OTQ2NDYwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gym workout"
+    },
+    {
+      "id": "service-weights",
+      "description": "A collection of dumbbells on a rack",
+      "imageUrl": "https://images.unsplash.com/photo-1534368270820-9de3d8053204?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWlnaHQlMjBsaWZ0aW5nfGVufDB8fHx8MTc1OTUwMTAzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "weight lifting"
+    },
+    {
+      "id": "service-cardio",
+      "description": "A row of modern treadmills",
+      "imageUrl": "https://images.unsplash.com/photo-1637713871652-4c9f1e601209?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxydW5uaW5nJTIwdHJlYWRtaWxsfGVufDB8fHx8MTc1OTUzOTA4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running treadmill"
+    },
+    {
+      "id": "service-yoga",
+      "description": "A person in a yoga pose in a serene studio",
+      "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx5b2dhJTIwcG9zZXxlbnwwfHx8fDE3NTk1MjE0OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga pose"
+    },
+    {
+      "id": "service-classes",
+      "description": "A group of people in a fitness class",
+      "imageUrl": "https://images.unsplash.com/photo-1607962837359-5e7e89f86776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncm91cCUyMGZpdG5lc3N8ZW58MHx8fHwxNzU5NTM2MTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "group fitness"
+    },
+    {
+      "id": "map",
+      "description": "A map showing the location of the gym",
+      "imageUrl": "https://images.unsplash.com/photo-1717343823307-973d0903d222?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaXR5JTIwbWFwfGVufDB8fHx8MTc1OTQ4MjkxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    }
+  ]
 }
